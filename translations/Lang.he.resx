@@ -349,7 +349,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ChargedPercent" xml:space="preserve">
-    <value>נטען ({0}%)</value>
+    <value>טעון ({0}%)</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Charging" xml:space="preserve">
@@ -477,8 +477,7 @@
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_AutoDisableWhenTimerEnds" xml:space="preserve">
-    <value>עצירת המצב האוטונומי בתום הזמן</value>
-    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
+    <value>השבתה אוטומטית בתום הזמן</value>
   </data>
   <data name="Settings_WindowMode" xml:space="preserve">
     <value>מצב חלון</value>
@@ -649,8 +648,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ForgetWifiNetworks" xml:space="preserve">
-    <value>שכחת רשתות Wi-Fi</value>
-    <comment>[AI-generated]</comment>
+    <value>שכחת רשתות</value>
   </data>
   <data name="SettingsSync_WifiNetworksForgotten" xml:space="preserve">
     <value>רשתות ה־Wi-Fi השמורות נמחקו.</value>
@@ -737,8 +735,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetWifiNetworks" xml:space="preserve">
-    <value>שכחת כל רשתות ה־Wi-Fi</value>
-    <comment>[AI-generated]</comment>
+    <value>מחיקת כל רשתות ה־Wi-Fi</value>
   </data>
   <data name="WifiInformation_ForgetConfirmation" xml:space="preserve">
     <value>כל רשתות ה־Wi-Fi השמורות במכשיר זה יימחקו. להמשיך?</value>
@@ -797,8 +794,7 @@
     <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
   </data>
   <data name="KnownWifiNetworks_Forget" xml:space="preserve">
-    <value>שכחת הרשת</value>
-    <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
+    <value>מחיקת הרשת</value>
   </data>
   <data name="KnownWifiNetworks_LoadTimedOut" xml:space="preserve">
     <value>תם הזמן הקצוב לטעינת רשתות Wi-Fi מוכרות.</value>
@@ -1389,8 +1385,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_SendTrace" xml:space="preserve">
-    <value>שליחת עקבה</value>
-    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
+    <value>שליחת עקבת מחסנית</value>
   </data>
   <data name="MainWindow_CrashProgram" xml:space="preserve">
     <value>הקרסת התוכנית</value>
@@ -1821,8 +1816,7 @@
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_EnableTele" xml:space="preserve">
-    <value>הפעל נהיגה</value>
-    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
+    <value>הפעלת נהיגה</value>
   </data>
   <data name="Control_Enable" xml:space="preserve">
     <value>הפעלה</value>
@@ -1873,8 +1867,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_MultipleDs" xml:space="preserve">
-    <value>מספר תחנות נהג</value>
-    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
+    <value>ריבוי תחנות נהג</value>
   </data>
   <data name="UdpError_WriteFailure" xml:space="preserve">
     <value>שגיאת כתיבה</value>
